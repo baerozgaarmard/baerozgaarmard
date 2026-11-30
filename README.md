@@ -1,42 +1,27 @@
 <div align="center">
 
-<!-- Header banner (inspired by mayhemantt & MartinHeinz) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3d0000,100:e5383b&height=210&section=header&text=Ayush%20Bhatt&fontColor=ffffff&fontSize=56&fontAlignY=35&desc=Creative%20Engineer%20%C2%B7%20AI%20Systems%20%C2%B7%20Full-Stack&descAlignY=57&animation=fadeIn" width="100%" alt="Ayush Bhatt" />
+<!-- Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3d0000,100:e5383b&height=210&section=header&text=Ayush%20Bhatt&fontColor=ffffff&fontSize=56&fontAlignY=35&desc=Creative%20Engineer%20·%20AI%20Systems%20·%20Full-Stack&descAlignY=57&animation=fadeIn" width="100%" alt="Ayush Bhatt" />
 
-<!-- Animated typing subtitle (inspired by zumrudu-anka & salesp07) -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=E5383B&center=true&vCenter=true&width=680&lines=Creative+Engineer+%26+Full-Stack+Developer;Autonomous+AI+Agents+%26+Video+Pipelines;Three.js%2C+WebGL+%26+Interactive+3D+Worlds;Shipping+independent+software+from+Dehradun%2C+IN" alt="Ayush Bhatt - Creative Engineer" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=E5383B&center=true&vCenter=true&width=680&lines=Creative+Engineer+%26+Full-Stack+Developer;Autonomous+AI+Agents+%26+Video+Pipelines;Three.js%2C+WebGL+%26+Interactive+3D+Worlds;Shipping+independent+software+from+Dehradun%2C+IN" alt="Typing SVG" />
 </a>
 
 <br />
 
-<!-- Live GitHub meta-badges (inspired by milaan9 & Spiderpig86) -->
-<p align="center">
+<p>
   <img src="https://komarev.com/ghpvc/?username=baerozgaarmard&label=Profile+Views&color=e5383b&style=for-the-badge" alt="Profile Views" />
   <a href="https://github.com/baerozgaarmard?tab=followers"><img src="https://img.shields.io/github/followers/baerozgaarmard?label=Followers&color=1f2937&style=for-the-badge&logo=github" alt="Followers" /></a>
   <a href="https://github.com/baerozgaarmard/baerozgaarmard"><img src="https://img.shields.io/github/last-commit/baerozgaarmard/baerozgaarmard?label=Updated&color=1f2937&style=for-the-badge&logo=git" alt="Last Updated" /></a>
 </p>
 
-<!-- Tagline motto (inspired by mayhemantt) -->
 <h5><i>⚡️ Fast prototypes, production-grade craft, zero boilerplate. The best code is the code that ships. ⚡️</i></h5>
 
 </div>
 
 ---
 
-<!-- Right-aligned Focus Matrix + Console intro (inspired by milaan9 & sciencepal) -->
-<table align="right">
-  <tr><th colspan="2" align="left">🧭 Core Focus</th></tr>
-  <tr><td>AI Agents &amp; RAG</td><td><code>★★★★★</code></td></tr>
-  <tr><td>TypeScript / React</td><td><code>★★★★★</code></td></tr>
-  <tr><td>Three.js &amp; WebGL</td><td><code>★★★★☆</code></td></tr>
-  <tr><td>Python / FastAPI</td><td><code>★★★★☆</code></td></tr>
-  <tr><td>DSP &amp; Video Gen</td><td><code>★★★★☆</code></td></tr>
-</table>
-
 ### 👋 About
-
-Hi, I'm **Ayush Bhatt** (`@baerozgaarmard`) — an independent **creative engineer and full-stack developer** based in Dehradun, India. I build autonomous AI agent pipelines, procedural 3D graphics, and crisp web applications from zero to production.
 
 ```console
 $ whoami
@@ -44,44 +29,130 @@ ayush bhatt · independent creative engineer · dehradun, uttarakhand, in
 
 $ focus --current
 autonomous ai agents · deterministic 3d/2d video engines · webgl & full-stack apps
+
+$ cat /etc/motd
+building things that think, move, and ship — from zero to production.
 ```
+
+<table align="right">
+  <tr><th colspan="2" align="left">🧭 Core Focus</th></tr>
+  <tr><td>AI Agents & RAG</td><td><code>●●●●●</code></td></tr>
+  <tr><td>TypeScript / React</td><td><code>●●●●●</code></td></tr>
+  <tr><td>Three.js & WebGL</td><td><code>●●●●○</code></td></tr>
+  <tr><td>Python / FastAPI</td><td><code>●●●●○</code></td></tr>
+  <tr><td>DSP & Video Gen</td><td><code>●●●●○</code></td></tr>
+</table>
+
+Hi, I'm **Ayush Bhatt** — an independent **creative engineer** based in Dehradun, India. I build autonomous AI agent pipelines, procedural 3D graphics, and production web applications.
+
+**What I do:**
+- 🤖 **AI Agents** — Autonomous pipelines with memory, planning, and tool use
+- 🎬 **Video Engines** — Code-native faceless short-form video studios
+- 🌐 **3D Web** — Interactive WebGL experiences with Three.js & GSAP
+- 🏗️ **Full-Stack** — React, Next.js, FastAPI — from prototype to deploy
 
 <br clear="both" />
 
 ---
 
-### 🛠 Tech Stack & Tools
+### 🛠 Tech Stack
 
-<!-- Dual-row centered skillicons grid (inspired by salesp07 & AVS1508) -->
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,kotlin,react,nextjs,threejs,vite,tailwind&perline=9" alt="Core languages and frontend stack" />
+  <img src="https://skillicons.dev/icons?i=ts,js,python,kotlin,react,nextjs,threejs,vite,tailwind&perline=9" alt="Frontend" />
   <br />
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,fastapi,postgres,firebase,docker,vercel,git,linux&perline=9" alt="Backend, data and infrastructure stack" />
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,fastapi,postgres,firebase,docker,vercel,git,linux&perline=9" alt="Backend & Infra" />
 </div>
+
+---
+
+### 📊 Stats & Activity
+
+<!-- Auto-updating summary from GitHub API -->
+
+<!-- DYNAMIC:STATS_SUMMARY:START -->
+📦 **18** public repos · ⭐ **5** total stars · 👥 **1** followers
+
+🔤 Top languages: **Python** (6) · **TypeScript** (6) · **HTML** (3) · **JavaScript** (1)
+<!-- DYNAMIC:STATS_SUMMARY:END -->
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=baerozgaarmard&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" height="180" alt="Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=baerozgaarmard&theme=radical&hide_border=true" height="180" alt="Streak" />
+  <br />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=baerozgaarmard&layout=compact&langs_count=8&theme=radical&hide_border=true" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=baerozgaarmard&bg_color=141321&color=e5383b&line=fe428e&point=a9fef7&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/baerozgaarmard/baerozgaarmard/output/snake-dark.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/baerozgaarmard/baerozgaarmard/output/snake.svg" />
+  </picture>
+</div>
+
+---
+
+### ⚡ Recent Activity
+
+<!-- Auto-updated by GitHub Actions daily -->
+
+<!-- DYNAMIC:RECENT_ACTIVITY:START -->
+1. ⬆️ Pushed **0 commits** to `main` in [baerozgaarmard/ai-bot-city-simulator](https://github.com/baerozgaarmard/ai-bot-city-simulator) — *2 days ago*
+2. ⬆️ Pushed **0 commits** to `main` in [baerozgaarmard/ai-bot-city-simulator](https://github.com/baerozgaarmard/ai-bot-city-simulator) — *1 day ago*
+3. ⬆️ Pushed **0 commits** to `main` in [baerozgaarmard/ai-bot-city-simulator](https://github.com/baerozgaarmard/ai-bot-city-simulator) — *2 days ago*
+4. ⬆️ Pushed **0 commits** to `main` in [baerozgaarmard/amara-dating-website](https://github.com/baerozgaarmard/amara-dating-website) — *3 days ago*
+5. ⬆️ Pushed **0 commits** to `main` in [baerozgaarmard/btc-triage](https://github.com/baerozgaarmard/btc-triage) — *2 days ago*
+6. ⬆️ Pushed **0 commits** to `main` in [baerozgaarmard/baerozgaarmard](https://github.com/baerozgaarmard/baerozgaarmard) — *2 days ago*
+7. ⬆️ Pushed **0 commits** to `main` in [baerozgaarmard/btc-triage](https://github.com/baerozgaarmard/btc-triage) — *2 days ago*
+8. ⬆️ Pushed **0 commits** to `main` in [baerozgaarmard/btc-triage](https://github.com/baerozgaarmard/btc-triage) — *2 days ago*
+<!-- DYNAMIC:RECENT_ACTIVITY:END -->
+
+---
+
+### 🔥 Recently Updated Repos
+
+<!-- DYNAMIC:REPOS_UPDATED:START -->
+| Repository | Lang | Description | Last Push |
+| :--- | :---: | :--- | :--- |
+| [ai-bot-city-simulator](https://github.com/baerozgaarmard/ai-bot-city-simulator) | `TypeScript` | Frontend-only AI Bot City Simulator — Vite, React, TypeScript, Phaser 3, Zust... ⭐ 1 | *6 hours ago* |
+| [btc-triage](https://github.com/baerozgaarmard/btc-triage) | `Python` | Zero-dependency Bitcoin address, raw transaction, and mempool stuck-tx triage... | *2 days ago* |
+| [amara-dating-website](https://github.com/baerozgaarmard/amara-dating-website) | `HTML` |  | *2 days ago* |
+| [tube-trek](https://github.com/baerozgaarmard/tube-trek) | `Python` | Autonomous agent-native YouTube Shorts studio. 100% free with zero API keys. ... ⭐ 1 | *4 days ago* |
+| [autonomous-lfq-pricing-agent](https://github.com/baerozgaarmard/autonomous-lfq-pricing-agent) | `Python` | Configurable, explainable pricing research and decision-support agent with ha... | *4 days ago* |
+<!-- DYNAMIC:REPOS_UPDATED:END -->
 
 ---
 
 ### 📌 Pinned Work
 
-<!-- Flagship pinned web build (assets/brandforge.jpg) + 2-column repo pins (inspired by MartinHeinz & zumrudu-anka) -->
 <table>
   <tr>
     <td colspan="2" align="center">
-      <a href="https://brandforge-media.vercel.app"><img src="assets/brandforge.jpg" width="100%" alt="BrandForge Media website: We forge brands that move" /></a>
+      <a href="https://brandforge-media.vercel.app"><img src="assets/brandforge.jpg" width="100%" alt="BrandForge Media" /></a>
       <br />
-      <b><a href="https://brandforge-media.vercel.app">BrandForge Media Website</a></b> · <a href="https://github.com/baerozgaarmard/brandforge-media">source code</a>
+      <b><a href="https://brandforge-media.vercel.app">BrandForge Media Website</a></b> · <a href="https://github.com/baerozgaarmard/brandforge-media">source</a>
       <br />
-      <sub>Interactive 3D web experience built with real-time WebGL, scroll-driven motion, and 33 search-ready static pages · Vite · Three.js · GSAP</sub>
+      <sub>Interactive 3D web experience: real-time WebGL, scroll-driven motion, 33 search-ready static pages · Vite · Three.js · GSAP</sub>
     </td>
   </tr>
 </table>
 
 <div align="center">
   <a href="https://github.com/baerozgaarmard/ultimate-faceless-shorts-pipeline">
-    <img width="48%" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=baerozgaarmard&repo=ultimate-faceless-shorts-pipeline&theme=radical&hide_border=true" alt="ultimate-faceless-shorts-pipeline" />
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=baerozgaarmard&repo=ultimate-faceless-shorts-pipeline&theme=radical&hide_border=true" alt="ultimate-faceless-shorts-pipeline" />
   </a>
   <a href="https://github.com/baerozgaarmard/tube-trek">
-    <img width="48%" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=baerozgaarmard&repo=tube-trek&theme=radical&hide_border=true" alt="tube-trek" />
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=baerozgaarmard&repo=tube-trek&theme=radical&hide_border=true" alt="tube-trek" />
+  </a>
+  <br />
+  <a href="https://github.com/baerozgaarmard/animated-shorts-skill">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=baerozgaarmard&repo=animated-shorts-skill&theme=radical&hide_border=true" alt="animated-shorts-skill" />
+  </a>
+  <a href="https://github.com/baerozgaarmard/ai-bot-city-simulator">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=baerozgaarmard&repo=ai-bot-city-simulator&theme=radical&hide_border=true" alt="ai-bot-city-simulator" />
   </a>
 </div>
 
@@ -89,138 +160,120 @@ autonomous ai agents · deterministic 3d/2d video engines · webgl & full-stack 
 
 ### 🎨 Featured Builds
 
-<!-- Visual preview grid + AI/systems engineering cards (inspired by midudev) -->
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/baerozgaarmard/animated-shorts-skill"><img src="assets/animated-shorts.jpg" width="100%" alt="Animated Shorts 3D Toon Studio frame" /></a>
+      <a href="https://github.com/baerozgaarmard/animated-shorts-skill"><img src="assets/animated-shorts.jpg" width="100%" alt="Animated Shorts Studio" /></a>
       <br />
-      <b><a href="https://github.com/baerozgaarmard/animated-shorts-skill">Animated Shorts Studio</a></b> · <a href="https://github.com/baerozgaarmard/animated-shorts-skill">code</a>
+      <b><a href="https://github.com/baerozgaarmard/animated-shorts-skill">Animated Shorts Studio</a></b>
       <br />
-      <sub>Autonomous 3D toon storytelling pipeline: 2D bean-head actors inside a painted 3D world · Three.js · Remotion · Python DSP</sub>
+      <sub>Autonomous 3D toon storytelling pipeline: 2D bean-head actors in a painted 3D world · Three.js · Remotion · Python DSP</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://invitations-xi.vercel.app"><img src="assets/wedding.jpg" width="100%" alt="Manas and Anchal wedding invitation" /></a>
+      <a href="https://invitations-xi.vercel.app"><img src="assets/wedding.jpg" width="100%" alt="Wedding Invitation" /></a>
       <br />
-      <b><a href="https://invitations-xi.vercel.app">Manas &amp; Anchal</a></b> · <a href="https://github.com/baerozgaarmard/manas-anchal-wedding-invitation">code</a>
+      <b><a href="https://invitations-xi.vercel.app">Manas & Anchal</a></b> · <a href="https://github.com/baerozgaarmard/manas-anchal-wedding-invitation">code</a>
       <br />
-      <sub>Interactive illustrated invitation crafted for mobile screens · React · Framer Motion</sub>
+      <sub>Interactive illustrated invitation for mobile screens · React · Framer Motion</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/baerozgaarmard/ai-bot-city-simulator">AI Bot City Simulator</a></b> · <a href="https://github.com/baerozgaarmard/ai-bot-city-simulator">code</a>
+      <b><a href="https://github.com/baerozgaarmard/enterprise-rag-chiller-manuals">Enterprise RAG — Chiller Manuals</a></b>
       <br />
-      <sub>Frontend-only living isometric town with 24 autonomous agents, persistent memories, A* pathfinding, and real simulation engine · Phaser 3 · React · Dexie</sub>
+      <sub>Grounded technical Q&A with document/page/chunk-level citations and insufficient-evidence refusal · Python · RAG</sub>
     </td>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/baerozgaarmard/enterprise-rag-chiller-manuals">Enterprise RAG — Chiller Manuals</a></b> · <a href="https://github.com/baerozgaarmard/enterprise-rag-chiller-manuals">code</a>
+      <b><a href="https://github.com/baerozgaarmard/document-intelligence-ocr-pipeline">Document Intelligence OCR</a></b>
       <br />
-      <sub>Grounded technical Q&amp;A over industrial chiller manuals with document, page, and chunk-level citations plus insufficient-evidence refusal · Python · RAG</sub>
+      <sub>Hybrid PyMuPDF & OCR pipeline preserving layout, headings, tables in versioned JSON · Python</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/baerozgaarmard/document-intelligence-ocr-pipeline">Document Intelligence OCR</a></b> · <a href="https://github.com/baerozgaarmard/document-intelligence-ocr-pipeline">code</a>
+      <b><a href="https://github.com/baerozgaarmard/autonomous-lfq-pricing-agent">Autonomous LFQ Pricing Agent</a></b>
       <br />
-      <sub>Hybrid PyMuPDF &amp; OCR pipeline preserving layout, headings, tables, and normalized bounding boxes in versioned JSON · Python · OCR</sub>
+      <sub>Explainable pricing-research agent with catalog baselines, competitor signals, and human-in-the-loop approval · Python</sub>
     </td>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/baerozgaarmard/autonomous-lfq-pricing-agent">Autonomous LFQ Pricing Agent</a></b> · <a href="https://github.com/baerozgaarmard/autonomous-lfq-pricing-agent">code</a>
+      <b><a href="https://btc-triage.vercel.app">btc-triage</a></b> · <a href="https://github.com/baerozgaarmard/btc-triage">code</a>
       <br />
-      <sub>Explainable pricing-research agent evaluating catalog cost baselines, competitor signals, and policy constraints with human-in-the-loop approval · Python · Agents</sub>
+      <sub>Zero-dependency Bitcoin CLI & web inspector: Base58Check, Bech32/Bech32m validation, raw SegWit/Legacy decoder, Esplora stuck-tx triage</sub>
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
-      <b><a href="https://btc-triage.vercel.app">btc-triage (satcheck) — Bitcoin Transaction &amp; Address Triage</a></b> · <a href="https://btc-triage.vercel.app">live demo</a> · <a href="https://github.com/baerozgaarmard/btc-triage">code</a>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/baerozgaarmard/Ai-Agent-Final">AI Wellness Agent</a></b>
       <br />
-      <sub>Zero-dependency Python Bitcoin CLI &amp; Vercel web inspector: offline Base58Check, Bech32 (BIP-173) &amp; Bech32m (BIP-350) Taproot validation, raw SegWit/Legacy hex decoder, and live Esplora stuck-tx diagnosis (BIP-125 RBF &amp; CPFP) · Python · Bitcoin</sub>
+      <sub>Wellness companion AI coach — memory, learning, safety-first crisis detection. LLM-optional, local-first · Python</sub>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/baerozgaarmard/demo-crm">EstateFlow CRM</a></b>
+      <br />
+      <sub>Mobile-first real-estate CRM for leads, one-tap calls, follow-ups and teams. Runs in demo mode · TypeScript</sub>
     </td>
   </tr>
 </table>
 
-<!-- Collapsible drawers for setup & additional builds (inspired by iampavangandhi & Spiderpig86) -->
 <details>
-  <summary><b>🗂️ Additional Builds</b> <i>(click to expand)</i></summary>
+  <summary><b>🗂️ More Builds</b> <i>(click to expand)</i></summary>
   <br />
 
 | Project | Focus | Link |
 | :--- | :--- | :--- |
-| **Stela (Apple Silicon on x86-64)** | Experimental UEFI translation layer with arm64-to-x86-64 translator and Metal driver work | [Repo](https://github.com/baerozgaarmard/Stela-Mac-Os) |
-| **BrandForge POS** | Offline-first restaurant POS and order management system | [Repo](https://github.com/baerozgaarmard/brandforge-pos) |
-| **Afreen Unisex Salon** | Accessible fast local-business landing page | [Repo](https://github.com/baerozgaarmard/Salon-Demo-website) |
+| **BrandForge POS** | Offline-first restaurant POS and order management | [Repo](https://github.com/baerozgaarmard/brandforge-pos) |
+| **Platinum Corp Demo** | Corporate demo website | [Repo](https://github.com/baerozgaarmard/platinum-corp-demo) |
+| **Afreen Unisex Salon** | Accessible local-business landing page | [Repo](https://github.com/baerozgaarmard/Salon-Demo-website) |
+| **Amara Dating** | Dating website build | [Repo](https://github.com/baerozgaarmard/amara-dating-website) |
+| **Stela (macOS on x86-64)** | Experimental UEFI translation layer | [Repo](https://github.com/baerozgaarmard/Stela-Mac-Os) |
 
 </details>
 
 <details>
-  <summary><b>⚙️ Environment &amp; Workflow</b> <i>(click to expand)</i></summary>
+  <summary><b>⚙️ Environment & Workflow</b> <i>(click to expand)</i></summary>
   <br />
   <ul>
     <li><b>OS:</b> Windows 11 + WSL2 / Linux</li>
     <li><b>Stack:</b> TypeScript, React, Next.js, Three.js, Remotion, Python (FastAPI, DSP, Whisper)</li>
     <li><b>Philosophy:</b> Minimal code, standard primitives first, zero unrequested abstractions</li>
-    <li><b>Current Obsession:</b> Agent-native procedural video &amp; 3D storytelling engines</li>
+    <li><b>Current Obsession:</b> Agent-native procedural video & 3D storytelling engines</li>
   </ul>
 </details>
 
 ---
 
-### 📊 Engineering Telemetry
+### 🏅 Highlights
 
 <div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=baerozgaarmard&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" alt="Ayush Bhatt's GitHub stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=baerozgaarmard&theme=radical&hide_border=true" alt="GitHub Streak" />
-  <br />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=baerozgaarmard&layout=compact&langs_count=8&theme=radical&hide_border=true" alt="Top Languages" />
-</div>
-
-<!-- Activity Graph (inspired by zumrudu-anka) -->
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=baerozgaarmard&bg_color=141321&color=e5383b&line=fe428e&point=a9fef7&area=true&hide_border=true" width="100%" alt="GitHub Contribution Activity Graph" />
-</div>
-
-<!-- Dark/light contribution snake (inspired by salesp07) -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/baerozgaarmard/baerozgaarmard/output/snake-dark.svg" />
-    <img alt="A snake eating my contribution graph" src="https://raw.githubusercontent.com/baerozgaarmard/baerozgaarmard/output/snake.svg" />
-  </picture>
-</div>
-
-<!-- Random Dev Quote (inspired by iampavangandhi) -->
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote" />
-</div>
-
----
-
-### 🏅 Highlights &amp; Achievements
-
-<div align="center">
-  <a href="https://github.com/baerozgaarmard"><img src="https://img.shields.io/badge/GitHub-Developer%20Program%20Member-1f2937?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Developer Program Member" /></a>
+  <a href="https://github.com/baerozgaarmard"><img src="https://img.shields.io/badge/GitHub-Developer%20Program%20Member-1f2937?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Developer Program" /></a>
   <br /><br />
-  <a href="https://github.com/baerozgaarmard?achievement=quickdraw&amp;tab=achievements"><img src="https://github.githubassets.com/assets/quickdraw-default--light-8f798b35341a.png" width="64" alt="Achievement: Quickdraw" title="Quickdraw" /></a>
+  <a href="https://github.com/baerozgaarmard?achievement=quickdraw&tab=achievements"><img src="https://github.githubassets.com/assets/quickdraw-default--light-8f798b35341a.png" width="64" alt="Quickdraw" title="Quickdraw" /></a>
   &nbsp;&nbsp;
-  <a href="https://github.com/baerozgaarmard?achievement=yolo&amp;tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="64" alt="Achievement: YOLO" title="YOLO" /></a>
+  <a href="https://github.com/baerozgaarmard?achievement=yolo&tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="64" alt="YOLO" title="YOLO" /></a>
 </div>
 
 ---
 
-### 🤝 Collaborate & Connect
+### 🤝 Connect
 
-I work directly with founders, product teams, and engineers to ship custom web apps, interactive 3D experiences, and autonomous AI workflows — fast turnarounds, zero middle layers.
+I work directly with founders, product teams, and engineers — custom web apps, interactive 3D, autonomous AI — fast turnarounds, zero middle layers.
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/ayushbhatt207"><img src="https://img.shields.io/badge/LinkedIn-Ayush%20Bhatt-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn: Ayush Bhatt" /></a>
-<a href="mailto:ayushbhatt207@gmail.com"><img src="https://img.shields.io/badge/Email-ayushbhatt207%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: ayushbhatt207@gmail.com" /></a>
-<a href="https://wa.me/919311267085"><img src="https://img.shields.io/badge/WhatsApp-Chat%20Direct-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp: +91 93112 67085" /></a>
-<a href="https://x.com/baerozgaarmard"><img src="https://img.shields.io/badge/X-baerozgaarmard-000000?style=for-the-badge&logo=x&logoColor=white" alt="X: @baerozgaarmard" /></a>
-<a href="https://www.instagram.com/baerozgaarmard"><img src="https://img.shields.io/badge/Instagram-baerozgaarmard-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram: @baerozgaarmard" /></a>
-<img src="https://img.shields.io/badge/Discord-ayush287904-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: ayush287904" />
+<a href="https://www.linkedin.com/in/ayushbhatt207"><img src="https://img.shields.io/badge/LinkedIn-Ayush%20Bhatt-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:ayushbhatt207@gmail.com"><img src="https://img.shields.io/badge/Email-ayushbhatt207%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://wa.me/919311267085"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+<a href="https://x.com/baerozgaarmard"><img src="https://img.shields.io/badge/X-baerozgaarmard-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://www.instagram.com/baerozgaarmard"><img src="https://img.shields.io/badge/Instagram-baerozgaarmard-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<img src="https://img.shields.io/badge/Discord-ayush287904-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
 
 <br /><br />
+
+<!-- DYNAMIC:TIMESTAMP:START -->
+<sub>🤖 This README auto-updates daily via [GitHub Actions](https://github.com/baerozgaarmard/baerozgaarmard/actions). Last refresh: **30 Nov 2026, 08:57 UTC**</sub>
+<!-- DYNAMIC:TIMESTAMP:END -->
+
+<br />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:e5383b,100:3d0000&height=110&section=footer" width="100%" alt="" />
 
