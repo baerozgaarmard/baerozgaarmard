@@ -72,7 +72,7 @@ Hi, I'm **Ayush Bhatt** — an independent **creative engineer** based in Dehrad
 <!-- DYNAMIC:STATS_SUMMARY:START -->
 📦 **18** public repos · ⭐ **5** total stars · 👥 **1** followers
 
-🔤 Top languages: **Python** (6) · **TypeScript** (6) · **HTML** (3) · **JavaScript** (1)
+🔤 Top languages: **Python** (7) · **TypeScript** (6) · **HTML** (3) · **JavaScript** (1)
 <!-- DYNAMIC:STATS_SUMMARY:END -->
 
 <div align="center">
@@ -119,7 +119,7 @@ Hi, I'm **Ayush Bhatt** — an independent **creative engineer** based in Dehrad
 | :--- | :---: | :--- | :--- |
 | [ai-bot-city-simulator](https://github.com/baerozgaarmard/ai-bot-city-simulator) | `TypeScript` | Frontend-only AI Bot City Simulator — Vite, React, TypeScript, Phaser 3, Zust... ⭐ 1 | *6 hours ago* |
 | [btc-triage](https://github.com/baerozgaarmard/btc-triage) | `Python` | Zero-dependency Bitcoin address, raw transaction, and mempool stuck-tx triage... | *2 days ago* |
-| [amara-dating-website](https://github.com/baerozgaarmard/amara-dating-website) | `HTML` |  | *2 days ago* |
+| [amara-dating-website](https://github.com/baerozgaarmard/amara-dating-website) | `HTML` |  | *3 days ago* |
 | [tube-trek](https://github.com/baerozgaarmard/tube-trek) | `Python` | Autonomous agent-native YouTube Shorts studio. 100% free with zero API keys. ... ⭐ 1 | *4 days ago* |
 | [autonomous-lfq-pricing-agent](https://github.com/baerozgaarmard/autonomous-lfq-pricing-agent) | `Python` | Configurable, explainable pricing research and decision-support agent with ha... | *4 days ago* |
 <!-- DYNAMIC:REPOS_UPDATED:END -->
@@ -270,7 +270,7 @@ I work directly with founders, product teams, and engineers — custom web apps,
 <br /><br />
 
 <!-- DYNAMIC:TIMESTAMP:START -->
-<sub>🤖 This README auto-updates daily via [GitHub Actions](https://github.com/baerozgaarmard/baerozgaarmard/actions). Last refresh: **30 Nov 2026, 08:57 UTC**</sub>
+<sub>🤖 This README auto-updates daily via [GitHub Actions](https://github.com/baerozgaarmard/baerozgaarmard/actions). Last refresh: **30 Nov 2026, 09:10 UTC**</sub>
 <!-- DYNAMIC:TIMESTAMP:END -->
 
 <br />
