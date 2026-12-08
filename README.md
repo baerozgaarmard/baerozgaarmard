@@ -70,7 +70,7 @@ Hi, I'm **Ayush Bhatt** — an independent **creative engineer** based in Dehrad
 <!-- Auto-updating summary from GitHub API -->
 
 <!-- DYNAMIC:STATS_SUMMARY:START -->
-📦 **24** public repos · ⭐ **6** total stars · 👥 **1** followers
+📦 **24** public repos · ⭐ **7** total stars · 👥 **1** followers
 
 🔤 Top languages: **TypeScript** (10) · **Python** (8) · **HTML** (3) · **JavaScript** (1)
 <!-- DYNAMIC:STATS_SUMMARY:END -->
@@ -100,14 +100,14 @@ Hi, I'm **Ayush Bhatt** — an independent **creative engineer** based in Dehrad
 <!-- Auto-updated by GitHub Actions daily -->
 
 <!-- DYNAMIC:RECENT_ACTIVITY:START -->
-1. ⬆️ Pushed **0 commits** to `main` in [baerozgaarmard/tube-trek](https://github.com/baerozgaarmard/tube-trek) — *1 day ago*
+1. ⬆️ Pushed **0 commits** to `main` in [baerozgaarmard/ai-bot-city-simulator](https://github.com/baerozgaarmard/ai-bot-city-simulator) — *20 hours ago*
 2. ⬆️ Pushed **0 commits** to `main` in [baerozgaarmard/ai-bot-city-simulator](https://github.com/baerozgaarmard/ai-bot-city-simulator) — *1 day ago*
-3. ⬆️ Pushed **0 commits** to `main` in [baerozgaarmard/ai-bot-city-simulator](https://github.com/baerozgaarmard/ai-bot-city-simulator) — *6 hours ago*
-4. ⬆️ Pushed **0 commits** to `main` in [baerozgaarmard/tube-trek](https://github.com/baerozgaarmard/tube-trek) — *2 days ago*
-5. ⬆️ Pushed **0 commits** to `main` in [baerozgaarmard/tube-trek](https://github.com/baerozgaarmard/tube-trek) — *1 day ago*
-6. ⬆️ Pushed **0 commits** to `main` in [baerozgaarmard/tube-trek](https://github.com/baerozgaarmard/tube-trek) — *2 days ago*
+3. ⬆️ Pushed **0 commits** to `main` in [baerozgaarmard/tube-trek](https://github.com/baerozgaarmard/tube-trek) — *2 days ago*
+4. ⬆️ Pushed **0 commits** to `main` in [baerozgaarmard/ai-bot-city-simulator](https://github.com/baerozgaarmard/ai-bot-city-simulator) — *2 days ago*
+5. ⬆️ Pushed **0 commits** to `main` in [baerozgaarmard/ai-bot-city-simulator](https://github.com/baerozgaarmard/ai-bot-city-simulator) — *1 day ago*
+6. ⬆️ Pushed **0 commits** to `main` in [baerozgaarmard/tube-trek](https://github.com/baerozgaarmard/tube-trek) — *3 days ago*
 7. ⬆️ Pushed **0 commits** to `main` in [baerozgaarmard/tube-trek](https://github.com/baerozgaarmard/tube-trek) — *2 days ago*
-8. ⬆️ Pushed **0 commits** to `main` in [baerozgaarmard/ai-bot-city-simulator](https://github.com/baerozgaarmard/ai-bot-city-simulator) — *1 day ago*
+8. ⬆️ Pushed **0 commits** to `main` in [baerozgaarmard/tube-trek](https://github.com/baerozgaarmard/tube-trek) — *4 days ago*
 <!-- DYNAMIC:RECENT_ACTIVITY:END -->
 
 ---
@@ -117,11 +117,11 @@ Hi, I'm **Ayush Bhatt** — an independent **creative engineer** based in Dehrad
 <!-- DYNAMIC:REPOS_UPDATED:START -->
 | Repository | Lang | Description | Last Push |
 | :--- | :---: | :--- | :--- |
-| [ai-bot-city-simulator](https://github.com/baerozgaarmard/ai-bot-city-simulator) | `TypeScript` | Frontend-only AI Bot City Simulator — Vite, React, TypeScript, Phaser 3, Zust... ⭐ 1 | *2 hours ago* |
-| [tube-trek](https://github.com/baerozgaarmard/tube-trek) | `Python` | Autonomous agent-native YouTube Shorts studio. 100% free with zero API keys. ... ⭐ 1 | *1 day ago* |
-| [earnings-call-stress-detector](https://github.com/baerozgaarmard/earnings-call-stress-detector) | `TypeScript` | Score how nervous a CEO sounds on an earnings call — and check whether it pre... | *6 days ago* |
-| [money-mule-ring-detector](https://github.com/baerozgaarmard/money-mule-ring-detector) | `Python` | Map money moving between accounts as a network to catch whole fraud rings. Ne... | *6 days ago* |
-| [insider-cluster-buy-radar](https://github.com/baerozgaarmard/insider-cluster-buy-radar) | `TypeScript` | Alert when several executives at one company buy their own stock at the same ... | *6 days ago* |
+| [ai-bot-city-simulator](https://github.com/baerozgaarmard/ai-bot-city-simulator) | `TypeScript` | Frontend-only AI Bot City Simulator — Vite, React, TypeScript, Phaser 3, Zust... ⭐ 1 | *1 hour ago* |
+| [tube-trek](https://github.com/baerozgaarmard/tube-trek) | `Python` | Autonomous agent-native YouTube Shorts studio. 100% free with zero API keys. ... ⭐ 1 | *2 days ago* |
+| [earnings-call-stress-detector](https://github.com/baerozgaarmard/earnings-call-stress-detector) | `TypeScript` | Score how nervous a CEO sounds on an earnings call — and check whether it pre... | *8 days ago* |
+| [money-mule-ring-detector](https://github.com/baerozgaarmard/money-mule-ring-detector) | `Python` | Map money moving between accounts as a network to catch whole fraud rings. Ne... | *8 days ago* |
+| [insider-cluster-buy-radar](https://github.com/baerozgaarmard/insider-cluster-buy-radar) | `TypeScript` | Alert when several executives at one company buy their own stock at the same ... | *8 days ago* |
 <!-- DYNAMIC:REPOS_UPDATED:END -->
 
 ---
@@ -270,7 +270,7 @@ I work directly with founders, product teams, and engineers — custom web apps,
 <br /><br />
 
 <!-- DYNAMIC:TIMESTAMP:START -->
-<sub>🤖 This README auto-updates daily via [GitHub Actions](https://github.com/baerozgaarmard/baerozgaarmard/actions). Last refresh: **07 Dec 2026, 08:46 UTC**</sub>
+<sub>🤖 This README auto-updates daily via [GitHub Actions](https://github.com/baerozgaarmard/baerozgaarmard/actions). Last refresh: **08 Dec 2026, 11:08 UTC**</sub>
 <!-- DYNAMIC:TIMESTAMP:END -->
 
 <br />
