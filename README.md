@@ -101,13 +101,13 @@ Hi, I'm **Ayush Bhatt** — an independent **creative engineer** based in Dehrad
 
 <!-- DYNAMIC:RECENT_ACTIVITY:START -->
 1. ⬆️ Pushed **0 commits** to `main` in [baerozgaarmard/ai-bot-city-simulator](https://github.com/baerozgaarmard/ai-bot-city-simulator) — *1 day ago*
-2. ⬆️ Pushed **0 commits** to `main` in [baerozgaarmard/ai-bot-city-simulator](https://github.com/baerozgaarmard/ai-bot-city-simulator) — *12 hours ago*
+2. ⬆️ Pushed **0 commits** to `main` in [baerozgaarmard/ai-bot-city-simulator](https://github.com/baerozgaarmard/ai-bot-city-simulator) — *1 day ago*
 3. ⬆️ Pushed **0 commits** to `main` in [baerozgaarmard/ai-bot-city-simulator](https://github.com/baerozgaarmard/ai-bot-city-simulator) — *1 day ago*
 4. ⬆️ Pushed **0 commits** to `main` in [baerozgaarmard/ai-bot-city-simulator](https://github.com/baerozgaarmard/ai-bot-city-simulator) — *2 days ago*
 5. ⬆️ Pushed **0 commits** to `main` in [baerozgaarmard/ai-bot-city-simulator](https://github.com/baerozgaarmard/ai-bot-city-simulator) — *1 day ago*
-6. ⬆️ Pushed **0 commits** to `main` in [baerozgaarmard/ai-bot-city-simulator](https://github.com/baerozgaarmard/ai-bot-city-simulator) — *3 days ago*
+6. ⬆️ Pushed **0 commits** to `main` in [baerozgaarmard/ai-bot-city-simulator](https://github.com/baerozgaarmard/ai-bot-city-simulator) — *2 days ago*
 7. ⬆️ Pushed **0 commits** to `main` in [baerozgaarmard/ai-bot-city-simulator](https://github.com/baerozgaarmard/ai-bot-city-simulator) — *3 days ago*
-8. ⬆️ Pushed **0 commits** to `main` in [baerozgaarmard/ai-bot-city-simulator](https://github.com/baerozgaarmard/ai-bot-city-simulator) — *3 days ago*
+8. ⬆️ Pushed **0 commits** to `main` in [baerozgaarmard/ai-bot-city-simulator](https://github.com/baerozgaarmard/ai-bot-city-simulator) — *2 days ago*
 <!-- DYNAMIC:RECENT_ACTIVITY:END -->
 
 ---
@@ -117,11 +117,11 @@ Hi, I'm **Ayush Bhatt** — an independent **creative engineer** based in Dehrad
 <!-- DYNAMIC:REPOS_UPDATED:START -->
 | Repository | Lang | Description | Last Push |
 | :--- | :---: | :--- | :--- |
-| [ai-bot-city-simulator](https://github.com/baerozgaarmard/ai-bot-city-simulator) | `TypeScript` | Frontend-only AI Bot City Simulator — Vite, React, TypeScript, Phaser 3, Zust... ⭐ 1 | *31 mins ago* |
-| [tube-trek](https://github.com/baerozgaarmard/tube-trek) | `Python` | Autonomous agent-native YouTube Shorts studio. 100% free with zero API keys. ... ⭐ 2 | *14 days ago* |
-| [earnings-call-stress-detector](https://github.com/baerozgaarmard/earnings-call-stress-detector) | `TypeScript` | Score how nervous a CEO sounds on an earnings call — and check whether it pre... | *22 days ago* |
-| [money-mule-ring-detector](https://github.com/baerozgaarmard/money-mule-ring-detector) | `Python` | Map money moving between accounts as a network to catch whole fraud rings. Ne... | *22 days ago* |
-| [insider-cluster-buy-radar](https://github.com/baerozgaarmard/insider-cluster-buy-radar) | `TypeScript` | Alert when several executives at one company buy their own stock at the same ... | *22 days ago* |
+| [ai-bot-city-simulator](https://github.com/baerozgaarmard/ai-bot-city-simulator) | `TypeScript` | Frontend-only AI Bot City Simulator — Vite, React, TypeScript, Phaser 3, Zust... ⭐ 1 | *42 mins ago* |
+| [tube-trek](https://github.com/baerozgaarmard/tube-trek) | `Python` | Autonomous agent-native YouTube Shorts studio. 100% free with zero API keys. ... ⭐ 2 | *15 days ago* |
+| [earnings-call-stress-detector](https://github.com/baerozgaarmard/earnings-call-stress-detector) | `TypeScript` | Score how nervous a CEO sounds on an earnings call — and check whether it pre... | *23 days ago* |
+| [money-mule-ring-detector](https://github.com/baerozgaarmard/money-mule-ring-detector) | `Python` | Map money moving between accounts as a network to catch whole fraud rings. Ne... | *23 days ago* |
+| [insider-cluster-buy-radar](https://github.com/baerozgaarmard/insider-cluster-buy-radar) | `TypeScript` | Alert when several executives at one company buy their own stock at the same ... | *23 days ago* |
 <!-- DYNAMIC:REPOS_UPDATED:END -->
 
 ---
@@ -270,7 +270,7 @@ I work directly with founders, product teams, and engineers — custom web apps,
 <br /><br />
 
 <!-- DYNAMIC:TIMESTAMP:START -->
-<sub>🤖 This README auto-updates daily via [GitHub Actions](https://github.com/baerozgaarmard/baerozgaarmard/actions). Last refresh: **23 Dec 2026, 06:24 UTC**</sub>
+<sub>🤖 This README auto-updates daily via [GitHub Actions](https://github.com/baerozgaarmard/baerozgaarmard/actions). Last refresh: **24 Dec 2026, 06:33 UTC**</sub>
 <!-- DYNAMIC:TIMESTAMP:END -->
 
 <br />
